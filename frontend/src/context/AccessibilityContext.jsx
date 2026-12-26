@@ -19,7 +19,6 @@ export const AccessibilityProvider = ({ children }) => {
     });
   };
 
-  // 1. Text-To-Speech (TTS) Read Aloud Engine
   const speak = (text, lang = 'English') => {
     if (!('speechSynthesis' in window)) {
       console.warn('Text-to-Speech not supported in this browser.');

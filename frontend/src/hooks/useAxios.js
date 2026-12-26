@@ -11,7 +11,6 @@ export const useAxios = () => {
       baseURL: API_URL,
     });
 
-    // Request interceptor: Inject JWT Token
     instance.interceptors.request.use(
       (config) => {
         if (token) {

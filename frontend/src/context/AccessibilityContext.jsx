@@ -25,7 +25,7 @@ export const AccessibilityProvider = ({ children }) => {
       return;
     }
 
-    // Cancel any active speech first
+
     window.speechSynthesis.cancel();
 
     // Map language names to BCP-47 tags

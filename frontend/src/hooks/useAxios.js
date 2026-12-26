@@ -21,7 +21,6 @@ export const useAxios = () => {
       (error) => Promise.reject(error)
     );
 
-    // Response interceptor: Log out user on 401 status
     instance.interceptors.response.use(
       (response) => response,
       (error) => {

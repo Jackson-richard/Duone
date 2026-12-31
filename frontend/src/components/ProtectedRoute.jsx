@@ -21,7 +21,6 @@ const ProtectedRoute = ({ children, allowedRoles }) => {
     );
   }
 
-  // Check if token exists or user is authenticated
   if (!token && !user) {
     return <Navigate to="/login" replace />;
   }

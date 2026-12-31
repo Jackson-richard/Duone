@@ -98,7 +98,7 @@ const Navbar = ({ onDrawerToggle }) => {
 
         {user && (
           <Box sx={{ display: 'flex', alignItems: 'center', gap: { xs: 1, sm: 3 } }}>
-            {/* Show Language selector for learners */}
+          
             {user.role === 'learner' && <LanguageSelector />}
 
             {/* Quick Access Accessibility Controls directly in Toolbar */}

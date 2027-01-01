@@ -23,7 +23,6 @@ exports.gradeAssessment = async (userId, assessmentId, submissions) => {
     const question = await Question.findById(sub.questionId);
     if (!question) continue;
 
-    // Check if the answer is correct
     // Trim and case-insensitive check for text, or direct option match
     const cleanCorrect = question.correctAnswer.trim().toLowerCase();
     const cleanSelected = sub.selectedAnswer.trim().toLowerCase();

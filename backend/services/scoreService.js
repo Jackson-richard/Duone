@@ -13,7 +13,7 @@ exports.gradeAssessment = async (userId, assessmentId, submissions) => {
   let totalPointsPossible = 0;
   let totalPointsScored = 0;
 
-  // Track scores by question type
+  
   const typePointsPossible = { Reading: 0, Writing: 0, Comprehension: 0 };
   const typePointsScored = { Reading: 0, Writing: 0, Comprehension: 0 };
 
